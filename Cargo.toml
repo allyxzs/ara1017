@@ -1,0 +1,18 @@
+[package]
+name = "ara1017"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1017 Urban Climate Atlas — fictional urban microclimate districts, local, zero external crates"
+license = "MIT"
+
+[lib]
+name = "ara1017"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1017"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false

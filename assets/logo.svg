@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="hot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff2e7e"/><stop offset="1" stop-color="#ff5a1f"/>
+    </linearGradient>
+    <linearGradient id="mid" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c218c9"/><stop offset="1" stop-color="#ff2e7e"/>
+    </linearGradient>
+    <linearGradient id="cool" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5b3df0"/><stop offset="1" stop-color="#c218c9"/>
+    </linearGradient>
+    <linearGradient id="warm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff8a1f"/><stop offset="1" stop-color="#ffc21f"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="52" fill="#180a22"/>
+  <rect x="34" y="34" width="80" height="80" rx="20" fill="url(#hot)"/>
+  <rect x="126" y="34" width="80" height="80" rx="20" fill="url(#mid)"/>
+  <rect x="34" y="126" width="80" height="80" rx="20" fill="url(#cool)"/>
+  <rect x="126" y="126" width="80" height="80" rx="20" fill="url(#warm)"/>
+  <circle cx="74" cy="74" r="17" fill="#ffffff" opacity="0.92"/>
+  <rect x="69" y="52" width="10" height="24" rx="5" fill="#ffffff" opacity="0.92"/>
+</svg>

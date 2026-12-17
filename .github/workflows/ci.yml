@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Versions
+        run: |
+          rustc --version
+          cargo --version
+      - name: Tests (100% offline)
+        run: cargo test
+      - name: Deterministic demo, example query and byte-for-byte chart
+        run: |
+          cargo build --release
+          chmod +x bin/ara1017
+          ./bin/ara1017 demo
+          ./bin/ara1017 demo --lang pt
+          ./bin/ara1017 demo --lang es
+          ./bin/ara1017 map exemplo/consulta.json
+          ./bin/ara1017 grafico /tmp/grafico-1017.svg
+          diff assets/grafico.svg /tmp/grafico-1017.svg
